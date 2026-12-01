@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L'Informatique et les Guerres Modernes</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <!-- شريط التقدم العلوي -->
+  <div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <!-- زر الرجوع (الجانب الأيسر) -->
+  <button class="nav-btn prev-btn" id="prevBtn" aria-label="Diapositive précédente">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="15 18 9 12 15 6"></polyline>
+    </svg>
+  </button>
+
+  <!-- زر التقدم (الجانب الأيمن) -->
+  <button class="nav-btn next-btn" id="nextBtn" aria-label="Diapositive suivante">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </button>
+
+  <!-- حاوية الشرائح -->
+  <main class="slides-wrapper" id="slidesWrapper">
+    
+    <!-- Slide 1 : العنوان -->
+    <section class="slide active">
+      <div class="slide-content hero">
+        <span class="badge">Exposé : Informatique & Défense</span>
+        <h1>L'Informatique dans les <span class="highlight">Guerres Modernes</span></h1>
+        <p class="subtitle">De l'outil de calcul stratégique au cyberespace : comment le numérique transforme l'art de la guerre.</p>
+        <div class="hint">Navigation : boutons latéraux ou flèches du clavier (← / →)</div>
+      </div>
+    </section>
+
+    <!-- Slide 2 : مقدمة -->
+    <section class="slide">
+      <div class="slide-content">
+        <span class="step">01 / Introduction</span>
+        <h2>Une Révolution Stratégique</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Conflits Traditionnels</h3>
+            <p>Supériorité basée sur le nombre de soldats, la puissance de feu mécanique et l'occupation physique du terrain.</p>
+          </div>
+          <div class="card accent-card">
+            <h3>Conflits Contemporains</h3>
+            <p>Supériorité fondée sur la maîtrise de l'information, les algorithmes, la vitesse de traitement et les réseaux.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 3 : الحرب السيبرانية -->
+    <section class="slide">
+      <div class="slide-content">
+        <span class="step">02 / Le Cinquième Domaine</span>
+        <h2>La Guerre Cybernétique (Cyber Warfare)</h2>
+        <ul class="feature-list">
+          <li><strong>Attaque d'infrastructures critiques :</strong> Paralysie des réseaux électriques, télécommunications, transports et systèmes bancaires.</li>
+          <li><strong>Cyberespionnage :</strong> Intrusion discrète dans les serveurs gouvernementaux et militaires pour dérober des plans stratégiques.</li>
+          <li><strong>Exemple historique (Stuxnet) :</strong> Premier logiciel malveillant ayant causé des dégâts matériels réels sur des installations industrielles.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Slide 4 : الاستخبارات والذكاء الاصطناعي -->
+    <section class="slide">
+      <div class="slide-content">
+        <span class="step">03 / Renseignement & Analyse</span>
+        <h2>Big Data & Intelligence Artificielle</h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3>1. Acquisition</h3>
+            <p>Imagerie satellitaire, radars, capteurs IoT et interception continue des signaux électromagnétiques.</p>
+          </div>
+          <div class="card">
+            <h3>2. Traitement IA</h3>
+            <p>Analyse automatisée de milliards de données, reconnaissance d'images et détection de mouvements suspects.</p>
+          </div>
+          <div class="card">
+            <h3>3. Aide à la Décision</h3>
+            <p>Modélisation prédictive des scénarios et optimisation en temps réel de la logistique militaire.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 5 : المسيرات والأنظمة المستقلة -->
+    <section class="slide">
+      <div class="slide-content">
+        <span class="step">04 / Robotique & Automatisation</span>
+        <h2>Drones & Systèmes Autonomes</h2>
+        <ul class="feature-list">
+          <li><strong>Informatique embarquée :</strong> Capteurs intelligents et calcul en temps réel directement intégrés dans l'appareil.</li>
+          <li><strong>Navigation autonome :</strong> Utilisation de la vision par ordinateur et de l'IA lorsque le signal GPS est brouillé.</li>
+          <li><strong>Précision et sécurité :</strong> Missions de surveillance ou d'intervention réalisées à distance sans exposer de vies humaines.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Slide 6 : التشفير والاتصالات -->
+    <section class="slide">
+      <div class="slide-content">
+        <span class="step">05 / Sécurité des Communications</span>
+        <h2>Cryptographie & Réseaux Résilients</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Cryptographie Militaire</h3>
+            <p>Chiffrement de bout en bout pour garantir la confidentialité, l'authenticité et l'intégrité des ordres transmis.</p>
+          </div>
+          <div class="card">
+            <h3>Guerre Électronique & Réseaux</h3>
+            <p>Déploiement de réseaux décentralisés et communication par satellite capables de résister au brouillage.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 7 : الحرب المعلوماتية -->
+    <section class="slide">
+      <div class="slide-content">
+        <span class="step">06 / Guerre Cognitive</span>
+        <h2>Guerre de l'Information & Désinformation</h2>
+        <ul class="feature-list">
+          <li><strong>Manipulation numérique :</strong> Diffusion massive de fausses informations (Fake News) et de contenus générés par IA (Deepfakes).</li>
+          <li><strong>Algorithmes d'influence :</strong> Exploitation des réseaux sociaux pour orienter l'opinion publique et déstabiliser l'adversaire.</li>
+          <li><strong>Cyber-défense cognitive :</strong> Développement d'outils informatiques pour détecter et contrer les campagnes de désinformation.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Slide 8 : التحديات الأخلاقية -->
+    <section class="slide">
+      <div class="slide-content">
+        <span class="step">07 / Enjeux & Limites</span>
+        <h2>Défis Éthiques et Sécuritaires</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Contrôle Humain</h3>
+            <p>Jusqu'où peut-on confier une décision critique sur le terrain à un algorithme autonome ?</p>
+          </div>
+          <div class="card">
+            <h3>Dommages Collatéraux</h3>
+            <p>La propagation incontrôlée de cyberarmes menace directement les hôpitaux, les entreprises et les civils.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 9 : الخاتمة -->
+    <section class="slide">
+      <div class="slide-content hero">
+        <span class="badge">Conclusion</span>
+        <h2>Le Code : Nouvelle Arme Stratégique</h2>
+        <p class="subtitle">Aujourd'hui, maîtriser l'informatique, les réseaux et l'intelligence artificielle est aussi déterminant que maîtriser l'espace aérien ou maritime.</p>
+        <div class="thanks">Merci pour votre attention — Avez-vous des questions ?</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- عداد الشرائح (أسفل اليسار) -->
+  <div class="slide-counter" id="slideCounter">1 / 9</div>
+
+  <!-- بطاقة المجموعة والأسماء (أسفل اليمين) -->
+  <div class="author-box">
+    <span class="group-tag">Groupe : TCS 4</span>
+    <div class="authors-list">
+      <span>Wassima Ouarrad</span>
+      <span class="dot">•</span>
+      <span>Othmane Saadi</span>
+    </div>
+  </div>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>

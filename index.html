@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Présentation du Projet — Informatique & Guerres Modernes</title>
+  <link rel="stylesheet" href="loading/loading.css" />
+</head>
+<body>
+  <!-- خلفية شبكية خفيفة -->
+  <div class="bg-grid"></div>
+
+  <!-- شريط علوي -->
+  <header class="navbar">
+    <div class="logo">
+      <span class="pulse-dot"></span>
+      <span>TCS 4 • Projet Numérique</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#axes">Axes</a>
+      <a href="#equipe">Équipe</a>
+      <a href="#tech">Architecture</a>
+    </nav>
+    <a href="main.html" class="btn-sm">Lancer les Slides →</a>
+  </header>
+
+  <main class="container">
+    <!-- 1. تقديم الموضوع -->
+    <section class="hero reveal">
+      <span class="pill">Exposé Académique • Informatique & Défense</span>
+      <h1>L'Informatique dans les <span class="gradient-text">Guerres Modernes</span></h1>
+      <p class="lead">
+        Une exploration interactive de la manière dont les algorithmes, la cybersécurité, 
+        l'intelligence artificielle et les réseaux redéfinissent les stratégies militaires contemporaines.
+      </p>
+      <div class="hero-actions">
+        <a href="index.html" class="btn-primary">
+          <span>Démarrer la Présentation</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+        <a href="#axes" class="btn-secondary">Découvrir le plan</a>
+      </div>
+    </section>
+
+    <!-- 2. أهم المحاور -->
+    <section id="axes" class="section reveal">
+      <div class="section-header">
+        <span class="tag">Programme de l'exposé</span>
+        <h2>Les Axes Principaux</h2>
+      </div>
+      <div class="axes-grid">
+        <article class="card">
+          <div class="card-num">01</div>
+          <h3>Révolution Stratégique</h3>
+          <p>Transition des conflits basés sur la force mécanique vers la suprématie de l'information et du calcul.</p>
+        </article>
+        <article class="card">
+          <div class="card-num">02</div>
+          <h3>Guerre Cybernétique</h3>
+          <p>Attaque et défense des infrastructures critiques, cyberespionnage et étude du cas Stuxnet.</p>
+        </article>
+        <article class="card">
+          <div class="card-num">03</div>
+          <h3>Big Data & IA</h3>
+          <p>Analyse de données satellitaires en temps réel, reconnaissance d'images et aide à la décision.</p>
+        </article>
+        <article class="card">
+          <div class="card-num">04</div>
+          <h3>Drones & Systèmes Autonomes</h3>
+          <p>Informatique embarquée, vision par ordinateur et navigation résiliente sans GPS.</p>
+        </article>
+        <article class="card">
+          <div class="card-num">05</div>
+          <h3>Cryptographie & Réseaux</h3>
+          <p>Chiffrement militaire des communications et résistance face au brouillage électronique.</p>
+        </article>
+        <article class="card">
+          <div class="card-num">06</div>
+          <h3>Guerre Cognitive & Éthique</h3>
+          <p>Lutte contre la désinformation (Deepfakes) et limites du contrôle humain sur les algorithmes.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. أعضاء المجموعة -->
+    <section id="equipe" class="section reveal">
+      <div class="section-header">
+        <span class="tag">Réalisation</span>
+        <h2>Membres du Groupe — <span class="highlight">TCS 4</span></h2>
+      </div>
+      <div class="team-grid">
+        <div class="member-card">
+          <div class="avatar">WO</div>
+          <div class="member-info">
+            <h3>Wassima Ouarrad</h3>
+            <span class="role">Groupe TCS 4 • Conception & Recherche</span>
+          </div>
+        </div>
+        <div class="member-card">
+          <div class="avatar">OS</div>
+          <div class="member-info">
+            <h3>Othmane Saadi</h3>
+            <span class="role">Groupe TCS 4 • Développement & Analyse</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. التقنيات المستعملة (Front-end, GitHub, Vercel) -->
+    <section id="tech" class="section reveal">
+      <div class="section-header">
+        <span class="tag">Stack Technique & Hébergement</span>
+        <h2>Conception Web & Déploiement Cloud</h2>
+      </div>
+      <div class="tech-banner">
+        <div class="tech-item">
+          <div class="tech-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </div>
+          <div>
+            <h4>100% Front-End</h4>
+            <p>Développé nativement avec <strong>HTML5</strong>, <strong>CSS3</strong> (Glassmorphism & Animations) et <strong>JavaScript</strong> Vanilla sans frameworks lourds.</p>
+          </div>
+        </div>
+
+        <div class="tech-item">
+          <div class="tech-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            </svg>
+          </div>
+          <div>
+            <h4>Hébergé sur GitHub</h4>
+            <p>Code source versionné et structuré dans un dépôt <strong>GitHub</strong> pour le suivi des modifications et le travail collaboratif.</p>
+          </div>
+        </div>
+
+        <div class="tech-item">
+          <div class="tech-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="12 2 22 20 2 20"></polygon>
+            </svg>
+          </div>
+          <div>
+            <h4>Déployé via Vercel</h4>
+            <p>Intégration continue (CI/CD) reliée à <strong>Vercel</strong> permettant une mise en ligne instantanée et haute performance à chaque mise à jour.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Projet Informatique — <strong>TCS 4</strong> (Wassima Ouarrad & Othmane Saadi) • Propulsé par GitHub & Vercel</p>
+  </footer>
+
+  <script src="loading/loading.js"></script>
+</body>
+</html>
